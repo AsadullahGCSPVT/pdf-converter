@@ -1,0 +1,47 @@
+{
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",  // Uncomment if you have a src directory
+    "outDir": "./dist",  // Uncomment to specify the output directory for JS files
+
+    // Environment Settings
+    "module": "nodenext",
+    "target": "esnext",
+    "types": ["react"],  // Add React types
+    "lib": ["dom", "esnext"],  // Add DOM and esnext types for modern JavaScript
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+
+    // Module Resolution Options
+    "baseUrl": ".",  // Set base directory for relative imports
+    "paths": {
+      "@/*": ["./src/*"]  // Enable absolute imports using `@` for the `src` directory
+    }
+  },
+  "include": ["src/**/*"],  // Include all files in the src folder
+  "exclude": ["node_modules"]  // Exclude node_modules folder
+}
